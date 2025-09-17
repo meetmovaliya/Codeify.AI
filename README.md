@@ -19,26 +19,7 @@ The goal is to help developers write cleaner, safer, and more efficient code wit
 - Tailwind CSS  
 - Gemini API  
 - Vite (or Create React App, depending on setup)  
-
-
-
--> Installation and Setup
-
-1. Clone the repository
-   git clone https://github.com/dhanrajsingh16/Code-Reviewer-AI.git
-   cd Code-Reviewer-AI
-   
-2. Install dependencies
-   npm install
-   
-3. Create a .env file in the project root and add your Gemini API key
-   VITE_GEMINI_API_KEY=your_api_key_here
-   
-4. Run the development server
-   npm run dev
-
-5. Open the app in your browser at
-   http://localhost:5173
+calhost:5173
 
 
 -> Usage
@@ -57,12 +38,5 @@ The goal is to help developers write cleaner, safer, and more efficient code wit
 
 3. Export reviews as PDF or Markdown
 
-4. GitHub Pull Request integration
-
-
-Project link -> https://code-reviewer-ai-dhanrajsingh16s-projects.vercel.app/
-
-Author
-
-Dhanraj Singh
+4. GitHub Pull Request integrationxr
 
